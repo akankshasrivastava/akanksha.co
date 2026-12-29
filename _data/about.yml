@@ -34,3 +34,30 @@ fragments:
     rotation: 1
     top: 50
     left: 50
+  - text: "I paint in oils. The canvas is patient in a way that gradient descent is not."
+    style: sticky-yellow
+    rotation: 1.8
+    top: 72
+    left: 5
+
+  - text: "Garak: a dog, a Mughal miniature, a kind of poem. I named my research project after all three meanings."
+    style: parchment
+    rotation: -1.2
+    top: 72
+    left: 52
+
+  - text: "The question I cannot stop asking: what does it mean to truly know something, and how would you check?"
+    style: sticky-pink
+    rotation: 0.5
+    top: 90
+    left: 25
+
+bio_short: "Researcher working on reasoning, assessment, and how machines learn."
+
+links:
+  - name: GitHub
+    url: "https://github.com/akankshasrivastava"
+  - name: LinkedIn
+    url: "https://linkedin.com/in/akankshasrivastava"
+  - name: Email
+    url: "mailto:akanksha@akanksha.co"
