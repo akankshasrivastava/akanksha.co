@@ -29,36 +29,35 @@ fragments:
     top: 50
     left: 3
 
-  - text: "BITS Pilani. Seattle. San Francisco. Hyderabad. The list of places I have called home is also a list of people I have loved."
+  - text: "BITS Pilani. Seattle. San Francisco. The list of places I have called home is also a list of people I have loved."
     style: torn-paper
     rotation: 1
     top: 50
     left: 50
-
-  - text: "I paint when I cannot write and write when I cannot sleep."
+  - text: "I paint in oils. The canvas is patient in a way that gradient descent is not."
     style: sticky-yellow
-    rotation: 3
+    rotation: 1.8
     top: 72
-    left: 10
+    left: 5
 
-  - text: "Garak is the best character in all of Star Trek and I will not be taking questions."
-    style: sticky-green
-    rotation: -1.5
-    top: 72
-    left: 55
-
-  - text: "The question is not what now. The question is who now."
+  - text: "Garak: a dog, a Mughal miniature, a kind of poem. I named my research project after all three meanings."
     style: parchment
+    rotation: -1.2
+    top: 72
+    left: 52
+
+  - text: "The question I cannot stop asking: what does it mean to truly know something, and how would you check?"
+    style: sticky-pink
     rotation: 0.5
     top: 90
-    left: 30
+    left: 25
 
-bio_short: "Akanksha Srivastava. Researcher, writer, painter. IIIT Hyderabad. Previously in product, in San Francisco, in another life."
+bio_short: "Researcher working on reasoning, assessment, and how machines learn."
 
 links:
-  - label: "twitter"
-    url: "https://twitter.com/akanksha"
-  - label: "medium"
-    url: "https://medium.com/@akanksha"
-  - label: "instagram"
-    url: "https://instagram.com/akanksha"
+  - name: GitHub
+    url: "https://github.com/akankshasrivastava"
+  - name: LinkedIn
+    url: "https://linkedin.com/in/akankshasrivastava"
+  - name: Email
+    url: "mailto:akanksha@akanksha.co"
