@@ -34,30 +34,31 @@ fragments:
     rotation: 1
     top: 50
     left: 50
-  - text: "I paint in oils. The canvas is patient in a way that gradient descent is not."
+
+  - text: "I paint when I cannot write. I write when I cannot think. I think when I cannot sleep."
     style: sticky-yellow
-    rotation: 1.8
+    rotation: 3
     top: 72
-    left: 5
+    left: 10
 
-  - text: "Garak: a dog, a Mughal miniature, a kind of poem. I named my research project after all three meanings."
+  - text: "Garak is the best character in Star Trek. I will not be taking questions."
+    style: sticky-green
+    rotation: -1.5
+    top: 72
+    left: 55
+
+  - text: "The question is not what I do now. The question is why it took me so long to notice what I was already doing."
     style: parchment
-    rotation: -1.2
-    top: 72
-    left: 52
-
-  - text: "The question I cannot stop asking: what does it mean to truly know something, and how would you check?"
-    style: sticky-pink
     rotation: 0.5
     top: 90
-    left: 25
+    left: 30
 
 bio_short: "Researcher working on reasoning, assessment, and how machines learn."
 
 links:
-  - name: GitHub
-    url: "https://github.com/akankshasrivastava"
-  - name: LinkedIn
-    url: "https://linkedin.com/in/akankshasrivastava"
-  - name: Email
-    url: "mailto:akanksha@akanksha.co"
+  - label: twitter
+    url: "https://x.com/akankshasriv"
+  - label: medium
+    url: "https://medium.com/@akankshasrivastava"
+  - label: instagram
+    url: "https://instagram.com/akankshasrivastava"
