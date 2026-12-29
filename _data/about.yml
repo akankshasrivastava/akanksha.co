@@ -29,36 +29,8 @@ fragments:
     top: 50
     left: 3
 
-  - text: "BITS Pilani. Seattle. San Francisco. Hyderabad. The list of places I have called home is also a list of people I have loved."
+  - text: "BITS Pilani. Seattle. San Francisco. The list of places I have called home is also a list of people I have loved."
     style: torn-paper
     rotation: 1
     top: 50
     left: 50
-
-  - text: "I paint when I cannot write and write when I cannot sleep."
-    style: sticky-yellow
-    rotation: 3
-    top: 72
-    left: 10
-
-  - text: "Garak is the best character in all of Star Trek and I will not be taking questions."
-    style: sticky-green
-    rotation: -1.5
-    top: 72
-    left: 55
-
-  - text: "The question is not what now. The question is who now."
-    style: parchment
-    rotation: 0.5
-    top: 90
-    left: 30
-
-bio_short: "Akanksha Srivastava. Researcher, writer, painter. IIIT Hyderabad. Previously in product, in San Francisco, in another life."
-
-links:
-  - label: "twitter"
-    url: "https://twitter.com/akanksha"
-  - label: "medium"
-    url: "https://medium.com/@akanksha"
-  - label: "instagram"
-    url: "https://instagram.com/akanksha"
